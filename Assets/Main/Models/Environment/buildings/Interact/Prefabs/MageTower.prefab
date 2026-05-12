@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &792584351640065495
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -10.718429
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.0000004943517
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -61.833805
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.00000008146034
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 788855523704253984, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_Name
+      value: MageTower
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      propertyPath: m_TagString
+      value: PlayerBuilding
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8966023331230349861}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -6127676615922389813}
+  m_SourcePrefab: {fileID: 100100000, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+--- !u!1 &450002163406940294 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 9e2e62b1590f0754e9e1f89ab9f1f2d3, type: 3}
+  m_PrefabInstance: {fileID: 792584351640065495}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &8966023331230349861
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450002163406940294}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.9297925, y: 2.181956, z: 1.1111263}
+  m_Center: {x: 0, y: 1.090978, z: 0.024436902}
+--- !u!114 &-6127676615922389813
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450002163406940294}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 38b3e2eb3e016e347ad6261a947d4c31, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MageTowerBuilding
+  maxHealth: 400
+  currentHealth: 400
+  destroyedVersion: {fileID: 6441448699625726479, guid: 5c0506dff97db32439817d346ee480aa, type: 3}
+  destroyedEffectPrefab: {fileID: 5554709623148898781, guid: 2da0071ce7e2af649bbf9f2805f319e9, type: 3}
+  <ConstructionPrice>k__BackingField: 1500
+  cooldown: 5
